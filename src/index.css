@@ -1,0 +1,78 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+.main{
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgb(15, 15, 15),black);
+}
+.cont{
+  min-height: 85vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 10px;
+}
+.card{
+  height: 300px;
+  width: 270px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+.card img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+.card a h2{
+  text-decoration: none;
+}
+.btns-outer{
+  display: flex;
+  width: 100vw;
+  justify-content: center;
+}
+.btns{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+.btns button{
+  padding: 10px 25px;
+  font-size: 1.3rem;
+  color: black;
+  background: linear-gradient(200deg, rgb(255, 110, 57),rgb(255, 31, 31));
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all ease 0.3s;
+}
+.btns button:hover{
+  background: linear-gradient(200deg, rgb(216, 104, 63),rgb(209, 43, 43));  
+}
+.btns button:active{
+  transform: scale(0.95);
+}
+.btns p{
+  font-size: 18px;
+  background-color: #ffffff52;
+  color: rgba(255, 255, 255, 0.603);
+  padding: 3px 6px;
+  border-radius: 8px;
+}
+.loading{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  
+}
